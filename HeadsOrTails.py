@@ -5,6 +5,10 @@ ROUNDS = 3
 
 
 def main():
+    print("Who are you?")
+    name = input("> ")
+    print(f"Hello, {name}!")
+
     results = [random.choice(["Heads", "Tails"]) for _ in range(ROUNDS)]
 
     print("Tossing a coin...")
@@ -16,9 +20,9 @@ def main():
     print(f"Heads: {heads}, Tails: {tails}")
 
     if heads > tails:
-        print("You won")
+        print(f"{name} won!")
     else:
-        print("You lost")
+        print(f"{name} lost!")
 
 
 if __name__ == "__main__":

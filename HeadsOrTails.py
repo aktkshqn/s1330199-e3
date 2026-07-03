@@ -5,6 +5,10 @@ ROUNDS = 3
 
 
 def main():
+    print("Who are you?")
+    name = input("> ")
+    print(f"Hello, {name}!")
+
     results = [random.choice(["Heads", "Tails"]) for _ in range(ROUNDS)]
 
     print("Tossing a coin...")
